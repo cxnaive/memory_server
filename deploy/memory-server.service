@@ -1,0 +1,16 @@
+[Unit]
+Description=Memory Server - LanceDB Memory Management API
+After=network.target
+
+[Service]
+Type=simple
+User=bot
+WorkingDirectory=/home/bot/.openclaw/workspace-arona
+ExecStart=/home/bot/.openclaw/workspace-arona/arona/bin/python plugins/memory_manager/run_server.py
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/bot/.openclaw/workspace-arona/logs/memory_server.log
+StandardError=append:/home/bot/.openclaw/workspace-arona/logs/memory_server.log
+
+[Install]
+WantedBy=multi-user.target

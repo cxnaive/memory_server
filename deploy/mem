@@ -1,0 +1,4 @@
+#!/bin/bash
+cd /home/bot/.openclaw/workspace-arona
+source arona/bin/activate
+python plugins/memory_manager/memory_cli.py "$@"
