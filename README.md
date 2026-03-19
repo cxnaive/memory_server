@@ -239,3 +239,4 @@ curl "http://localhost:8765/search-all?chat_id=group:1070573670&query=原神"
 
 - [FRAMEWORK.md](./FRAMEWORK.md) - 架构设计文档
 - [deploy/mem.md](./deploy/mem.md) - CLI 详细用法
+- [deploy/prompt.md](./deploy/prompt.md) - Agent 主动调用记忆系统的提示词模板
